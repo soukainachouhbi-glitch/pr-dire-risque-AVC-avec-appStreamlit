@@ -1,0 +1,21 @@
+gender,age,hypertension,heart_disease,ever_married,work_type,Residence_type,avg_glucose_level,bmi,smoking_status
+Female,63.0,0,0,Yes,Self-employed,Urban,65.71,29.2,smokes
+Male,54.0,0,0,Yes,Private,Urban,86.26,35.1,formerly smoked
+Male,56.0,1,0,Yes,Private,Rural,206.66,21.9,smokes
+Male,54.0,0,0,Yes,Private,Rural,89.41,42.4,smokes
+Female,44.0,0,0,Yes,Private,Rural,97.27,26.0,never smoked
+Male,19.0,0,0,No,Private,Rural,95.18,24.9,smokes
+Female,69.0,0,0,Yes,Private,Rural,103.73,34.7,never smoked
+Male,16.0,0,0,No,Private,Urban,80.55,23.5,smokes
+Female,65.0,0,0,No,Govt_job,Urban,60.7,31.3,never smoked
+Male,45.0,0,0,Yes,Private,Rural,97.12,29.2,never smoked
+Male,18.0,0,0,No,Private,Urban,79.35,23.6,Unknown
+Female,19.0,0,0,No,Private,Urban,125.43,32.2,Unknown
+Male,82.0,0,0,Yes,Private,Urban,217.57,33.5,formerly smoked
+Male,65.0,0,0,Yes,Private,Urban,58.87,36.6,never smoked
+Female,54.0,1,0,No,Private,Urban,97.06,28.5,formerly smoked
+Male,24.0,0,0,No,Private,Urban,59.28,43.2,never smoked
+Female,26.0,0,0,No,Private,Urban,100.31,38.6,never smoked
+Male,55.0,0,0,Yes,Govt_job,Rural,108.35,40.8,formerly smoked
+Female,54.0,0,0,Yes,Govt_job,Urban,231.54,29.9,never smoked
+Female,53.0,0,0,Yes,Private,Urban,73.6,27.0,never smoked

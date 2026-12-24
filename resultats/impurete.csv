@@ -1,0 +1,16 @@
+variable,importance
+age,0.5888
+avg_glucose_level,0.2229
+bmi,0.1412
+hypertension_0,0.0139
+hypertension_1,0.0103
+heart_disease_0,0.0063
+heart_disease_1,0.0054
+work_type_Self-employed,0.0028
+ever_married_Yes,0.0028
+work_type_Private,0.0027
+ever_married_No,0.0024
+smoking_status_formerly smoked,0.0005
+gender_Other,0.0
+gender_Female,0.0
+gender_Male,0.0

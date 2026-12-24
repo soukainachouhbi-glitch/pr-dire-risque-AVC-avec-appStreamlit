@@ -1,0 +1,6 @@
+modèle,combinaisons,meilleur,AUC VC
+Arbre de décision,20,"{'max_depth': 7, 'min_samples_leaf': 100}",0.830 ± 0.017
+Forêt aléatoire,12,"{'max_features': 0.5, 'min_samples_leaf': 30, 'n_estimators': 300}",0.850 ± 0.014
+AdaBoost,9,"{'learning_rate': 0.5, 'n_estimators': 100}",0.842 ± 0.009
+Gradient boosting,12,"{'learning_rate': 0.03, 'max_depth': 2, 'n_estimators': 200}",0.851 ± 0.013
+Perceptron multicouche,18,"{'alpha': 1.0, 'hidden_layer_sizes': (8,), 'learning_rate_init': 0.001}",0.840 ± 0.013

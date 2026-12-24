@@ -1,0 +1,40 @@
+{
+  "journal": [
+    "Colonnes retirées : id",
+    "2 valeur(s) impossible(s) de bmi remplacée(s) par « manquant »",
+    "0 doublon(s) supprimé(s)"
+  ],
+  "app": 4088,
+  "test": 1022,
+  "positifs_app": 199,
+  "positifs_test": 50,
+  "final": "Gradient boosting",
+  "parametres": "{'learning_rate': 0.03, 'max_depth': 2, 'n_estimators': 200}",
+  "seuil": 0.058,
+  "vc_au_seuil": {
+    "exactitude": 0.7551369863013698,
+    "précision": 0.14260249554367202,
+    "rappel": 0.8040201005025126,
+    "spécificité": 0.7526356389817433,
+    "F1": 0.24224072672218017,
+    "AUC": 0.849157073616992,
+    "AP": 0.19611015767625994,
+    "VP": 160,
+    "FP": 962,
+    "FN": 39,
+    "VN": 2927
+  },
+  "test_au_seuil": {
+    "exactitude": 0.7651663405088063,
+    "précision": 0.15073529411764705,
+    "rappel": 0.82,
+    "spécificité": 0.7623456790123457,
+    "F1": 0.2546583850931677,
+    "AUC": 0.8435802469135802,
+    "AP": 0.24125233872255403,
+    "VP": 41,
+    "FP": 231,
+    "FN": 9,
+    "VN": 741
+  }
+}

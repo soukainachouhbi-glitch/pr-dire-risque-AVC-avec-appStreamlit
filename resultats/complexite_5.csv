@@ -1,0 +1,6 @@
+hidden_layer_sizes,score apprentissage,score validation,écart-type validation
+"(2,)",0.849,0.837,0.012
+"(8,)",0.854,0.838,0.014
+"(32,)",0.909,0.814,0.017
+"(64,)",0.938,0.787,0.012
+"(128,)",0.962,0.766,0.017

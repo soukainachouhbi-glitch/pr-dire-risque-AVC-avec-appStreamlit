@@ -1,0 +1,5 @@
+modèle,entraînement,rappel VC,rappel,précision,exactitude,AUC
+Arbre de décision,standard,0.0,0.0,0.0,0.951,0.829
+Arbre de décision,pondéré,0.819,0.8,0.134,0.738,0.826
+Forêt aléatoire,standard,0.0,0.0,0.0,0.951,0.835
+Forêt aléatoire,pondéré,0.819,0.82,0.145,0.755,0.843

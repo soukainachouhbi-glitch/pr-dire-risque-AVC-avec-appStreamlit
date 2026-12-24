@@ -1,0 +1,11 @@
+variable,importance,écart-type
+age,0.269,0.0356
+avg_glucose_level,0.013,0.0041
+bmi,0.0067,0.0028
+work_type,0.0042,0.0017
+hypertension,0.0016,0.0027
+heart_disease,0.0012,0.0019
+gender,0.0,0.0
+Residence_type,0.0,0.0
+smoking_status,-0.0,0.0002
+ever_married,-0.0005,0.0022
